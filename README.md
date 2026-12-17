@@ -17,3 +17,8 @@ What Makes This App Great:
 --------------------------------------
 👨‍💻 Proudly built and developed by Dany. 🚀
 --------------------------------------
+
+## Live Links
+* [SCHOOL CREATOR](https://gravityedu-school-creator.netlify.app)
+* [ADMIN APP](https://gravity-admin.netlify.app)
+* [LOGIN](https://gravity-edu-login.netlify.app)
