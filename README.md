@@ -13,5 +13,7 @@ What Makes This App Great:
 --------------------------------------
 • 😌 Zero Worries: Say goodbye to messy paperwork and disconnected tools—everything runs smoothly in one unified system.
 --------------------------------------
+. We have made a chat app for chatting with your friends and teachers
+--------------------------------------
 👨‍💻 Proudly built and developed by Dany. 🚀
 --------------------------------------
